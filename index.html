@@ -12,6 +12,30 @@
   <title>Tasnia Tahsin | PhD Researcher</title>
 
   <style>
+    /* PRESENTATION PHOTO GALLERY */
+
+.presentation-gallery {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 1.2rem;
+}
+
+.presentation-gallery img {
+  display: block;
+  width: 220px;
+  height: 160px;
+  max-width: 100%;
+  object-fit: contain;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.presentation-gallery img:hover {
+  transform: scale(1.04);
+}
 
     :root {
       --bg: #f4eee7;
@@ -487,10 +511,6 @@
         Research
       </a>
 
-      <a href="#skills" data-page="skills">
-        Skills
-      </a>
-
       <a href="#teaching" data-page="teaching">
         Teaching
       </a>
@@ -821,97 +841,6 @@
   </main>
 
 </div>
-
-
-
-<!-- =====================================
-     SKILLS PAGE
-===================================== -->
-
-<div id="skills" class="page">
-
-  <main class="content">
-
-    <h2 class="section-title">
-      Technical Skills
-    </h2>
-
-
-    <div class="section-block">
-
-      <div class="section-heading">
-        Programming Languages
-      </div>
-
-      <div class="pill-row">
-
-        <span class="pill">Python</span>
-        <span class="pill">C++</span>
-        <span class="pill">MATLAB</span>
-
-      </div>
-
-    </div>
-
-
-    <div class="section-block">
-
-      <div class="section-heading">
-        Machine Learning
-      </div>
-
-      <div class="pill-row">
-
-        <span class="pill">PyTorch</span>
-        <span class="pill">TensorFlow</span>
-        <span class="pill">scikit-learn</span>
-
-      </div>
-
-    </div>
-
-
-    <div class="section-block">
-
-      <div class="section-heading">
-        MRI and Image Processing
-      </div>
-
-      <div class="pill-row">
-
-        <span class="pill">FSL</span>
-        <span class="pill">FreeSurfer</span>
-        <span class="pill">DSI Studio</span>
-        <span class="pill">MRtrix3</span>
-
-      </div>
-
-    </div>
-
-
-    <div class="section-block">
-
-      <div class="section-heading">
-        Other Tools
-      </div>
-
-      <div class="pill-row">
-
-        <span class="pill">CST Studio Suite</span>
-        <span class="pill">Git</span>
-        <span class="pill">Linux</span>
-        <span class="pill">LaTeX</span>
-        <span class="pill">Google Colab</span>
-        <span class="pill">Jupyter Notebook</span>
-
-      </div>
-
-    </div>
-
-  </main>
-
-</div>
-
 
 
 <!-- =====================================
@@ -1362,7 +1291,6 @@
     </h2>
 
     
-
     <!-- PRESENTATION 1 -->
     
 <div class="presentation-card">
